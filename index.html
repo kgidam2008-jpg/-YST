@@ -1,0 +1,232 @@
+﻿<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="YST는 YouTube 구독 채널과 구독 기록을 관리할 수 있는 Windows 데스크톱 프로그램입니다.">
+    <title>YST</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="page">
+        <header class="header">
+            <div class="wrap head">
+                <a href="#" class="logo">YST</a>
+
+                <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+                    <span class="menu-line"></span>
+                    <span class="menu-line"></span>
+                </button>
+
+                <nav class="nav">
+                    <a href="#about" class="nav-link">소개</a>
+                    <a href="#features" class="nav-link">주요 기능</a>
+                    <a href="#guide" class="nav-link">사용 방법</a>
+                    <a href="#download" class="nav-link">다운로드</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <div class="wrap hero-wrap">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            나의 YouTube 구독 정보를
+                            <br>
+                            보다 더 체계적으로.
+                        </h1>
+                        <hr>
+                        <p class="desc">
+                            구독 채널을 확인하고, 구독 기록을 관리하며
+                            나만의 구독 정보를 한곳에서 관리할 수 있습니다.
+                        </p>
+                        <a href="#download" class="main-link">
+                            프로그램 다운로드
+                            <span class="link-arrow">→</span>
+                        </a>
+                    </div>
+
+                    <div class="hero-side">
+                        <hr class="hero-side-line">
+                        <p class="hero-side-title">구독 목록부터 기록까지</p>
+                        <span class="hero-side-desc">나의 채널을 직접 관리하는 방법에 대해!</span>
+                    </div>
+                </div>
+
+                <div class="wrap meta">
+                    <div class="meta-item">
+                        <span class="meta-name">실행 환경</span>
+                        <strong class="meta-value">Windows</strong>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-name">프로그램 형태</span>
+                        <strong class="meta-value">Desktop Application</strong>
+                    </div>
+
+                    <div class="meta-item">
+                        <span class="meta-name">연동 서비스</span>
+                        <strong class="meta-value">YouTube Data API</strong>
+                    </div>
+                </div>
+            </section>
+
+            
+<section class="preview">
+    <div class="wrap">
+        <div class="screen">
+            <img
+                class="screen-img"
+                src="images/yst-preview.png"
+                alt="YST 프로그램 화면 미리보기"
+            >
+
+            <div class="screen-empty">
+                <p class="screen-title">프로그램 화면</p>
+                <span class="screen-desc">실제 YST 실행 화면을 이곳에서 확인할 수 있습니다.</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+            <section class="section" id="about">
+                <div class="wrap">
+                    <div class="section-head">
+                        <span class="label">ABOUT</span>
+                        <h2 class="section-title">YST 소개</h2>
+                    </div>
+
+                    <div class="about-text">
+                        <p class="about-paragraph">
+                            YST는 YouTube 계정과 연결하여 현재 구독 중인 채널을 확인하고,
+                            구독 목록과 관련 기록을 관리할 수 있도록 만든 Windows 프로그램입니다.
+                        </p>
+                        <p class="about-paragraph">
+                            채널 동기화를 통한 구독 기록 확인, 채널 보관함,
+                            데이터 백업 및 복구까지 구독 정보를 보다 편리하게 관리할 수 있도록 구성했습니다.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="features">
+                <div class="wrap">
+                    <div class="section-head">
+                        <span class="label">FEATURES</span>
+                        <h2 class="section-title">주요 기능</h2>
+                        <p class="section-desc">YST에서 제공하는 기능을 확인해 보세요.</p>
+                    </div>
+
+                    <div class="features">
+                        <article class="feature">
+                            <div class="feature-info">
+                                <h3 class="feature-title">구독 채널 관리</h3>
+                                <p class="feature-desc">YouTube 계정과 연동하여 구독 중인 채널을 확인하고 관리합니다.</p>
+                            </div>
+                            <span class="feature-number">01</span>
+                        </article>
+
+                        <article class="feature">
+                            <div class="feature-info">
+                                <h3 class="feature-title">구독 기록</h3>
+                                <p class="feature-desc">동기화 과정에서 확인한 구독 관련 기록을 저장하고 확인합니다.</p>
+                            </div>
+                            <span class="feature-number">02</span>
+                        </article>
+
+                        <article class="feature">
+                            <div class="feature-info">
+                                <h3 class="feature-title">채널 보관함</h3>
+                                <p class="feature-desc">자주 확인하지 않는 채널을 별도로 보관하여 목록을 정리합니다.</p>
+                            </div>
+                            <span class="feature-number">03</span>
+                        </article>
+
+                        <article class="feature">
+                            <div class="feature-info">
+                                <h3 class="feature-title">구독 통계</h3>
+                                <p class="feature-desc">저장된 구독 데이터를 바탕으로 구독 현황을 확인합니다.</p>
+                            </div>
+                            <span class="feature-number">04</span>
+                        </article>
+
+                        <article class="feature">
+                            <div class="feature-info">
+                                <h3 class="feature-title">데이터 백업 및 복구</h3>
+                                <p class="feature-desc">프로그램에 저장된 데이터를 백업하고 필요할 때 복구합니다.</p>
+                            </div>
+                            <span class="feature-number">05</span>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" id="guide">
+                <div class="wrap">
+                    <div class="section-head">
+                        <span class="label">GUIDE</span>
+                        <h2 class="section-title">사용 방법</h2>
+                        <p class="section-desc">간단한 과정으로 프로그램을 시작할 수 있습니다.</p>
+                    </div>
+
+                    <div class="guide">
+                        <article class="guide-item">
+                            <span class="guide-number">01</span>
+                            <div class="guide-info">
+                                <h3 class="guide-title">프로그램 실행</h3>
+                                <p class="guide-desc">다운로드한 프로그램을 실행합니다.</p>
+                            </div>
+                        </article>
+
+                        <article class="guide-item">
+                            <span class="guide-number">02</span>
+                            <div class="guide-info">
+                                <h3 class="guide-title">YouTube 계정 연결</h3>
+                                <p class="guide-desc">Google 계정 인증을 진행하여 YouTube 계정을 연결합니다.</p>
+                            </div>
+                        </article>
+
+                        <article class="guide-item">
+                            <span class="guide-number">03</span>
+                            <div class="guide-info">
+                                <h3 class="guide-title">구독 목록 동기화</h3>
+                                <p class="guide-desc">동기화를 진행하고 프로그램에서 구독 정보를 확인합니다.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="download" id="download">
+                <div class="wrap download-wrap">
+                    <div class="download-info">
+                        <span class="label">DOWNLOAD</span>
+                        <h2 class="download-title">YST를 사용해 보세요.</h2>
+                        <p class="download-desc">최신 버전과 프로그램 관련 파일은 GitHub에서 확인할 수 있습니다.</p>
+                    </div>
+
+                    <a class="download-link" href="https://github.com/kgidam2008-jpg/-YST/releases" target="_blank" rel="noopener noreferrer">
+                        다운로드 페이지
+                        <span class="link-arrow">→</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="wrap foot-top">
+                <div class="foot-links">
+                    <a class="foot-link" href="privacy.html">개인정보 처리방침</a>
+                    <a class="foot-link" href="https://github.com/kgidam2008-jpg/-YST" target="_blank" rel="noopener noreferrer">GitHub</a>
+                </div>
+
+                <p class="foot-name">YouTube Subscription Tracker</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
