@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+client_secret.json
+youtube_token.json
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec.bak
+*.db
+*.db-journal
+*.sqlite3
+.idea/
+.vscode/
