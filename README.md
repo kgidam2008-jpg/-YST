@@ -1,4 +1,4 @@
-\#YST (YouTube Subscription Tracker) - 해당 프로그램은 AI를 참고하여 제작 되었습니다. / 제작 비율은(user:AI - 7:3) 정도 사용 되었습니다!
+\#YST (YouTube Subscription Tracker) - 해당 프로그램은 AI를 참고하여 제작 되었습니다. / 제작 비율은(user:AI - 6:4) 정도 사용 되었습니다!
 YST는 youtube 구독 채널과 구독 변화를 기록하고 관리하는 windows 데스크탑 애플리케이션입니다.
 
 \# 주요 기능
